@@ -1,0 +1,2921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mr. Kharel Tours & Travels | Visa, Flights & Tour Packages</title>
+
+<meta name="description" content="Mr. Kharel Tours & Travels provides visa assistance, documentation support, international flight tickets, tour packages and travel consultation from Kathmandu, Nepal.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================================================
+   BASIC SETTINGS
+========================================================= */
+
+:root {
+    --navy: #071a35;
+    --blue: #075aa8;
+    --orange: #ff7900;
+    --gold: #ffb000;
+    --light: #f6f9fc;
+    --white: #ffffff;
+    --text: #172033;
+    --muted: #667085;
+    --border: #e5eaf0;
+    --shadow: 0 20px 60px rgba(7, 26, 53, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1180px, 92%);
+    margin: auto;
+}
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.topbar {
+    background: var(--navy);
+    color: white;
+    padding: 9px 0;
+    font-size: 13px;
+}
+
+.topbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-text strong {
+    display: block;
+    color: var(--navy);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.logo-text span {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a {
+    transition: 0.25s;
+}
+
+.nav-links a:hover {
+    color: var(--orange);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 21px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.btn-primary {
+    background: var(--blue);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(7, 90, 168, 0.25);
+}
+
+.btn-orange {
+    background: linear-gradient(135deg, var(--orange), var(--gold));
+    color: white;
+}
+
+.btn-orange:hover {
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border-color: white;
+    color: white;
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+.mobile-menu {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--navy);
+}
+
+.mobile-nav {
+    display: none;
+    background: white;
+    border-top: 1px solid var(--border);
+}
+
+.mobile-nav a {
+    display: block;
+    padding: 14px 5%;
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+}
+
+.mobile-nav a:hover {
+    color: var(--orange);
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    min-height: 720px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 19, 40, 0.95),
+            rgba(4, 19, 40, 0.70),
+            rgba(4, 19, 40, 0.25)
+        ),
+        url("https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=2000&q=85")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 760px;
+    padding: 100px 0;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold);
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.02;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 18px;
+    margin-bottom: 34px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.trust-line {
+    margin-top: 35px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* =========================================================
+   QUICK SERVICES
+========================================================= */
+
+.quick-services {
+    margin-top: -55px;
+    position: relative;
+    z-index: 5;
+}
+
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: white;
+    box-shadow: var(--shadow);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.quick-card {
+    padding: 28px;
+    border-right: 1px solid var(--border);
+}
+
+.quick-card:last-child {
+    border-right: 0;
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #edf4ff;
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.quick-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.quick-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =========================================================
+   GENERAL SECTIONS
+========================================================= */
+
+section {
+    padding: 100px 0;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin-bottom: 50px;
+}
+
+.section-heading.center {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--navy);
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* =========================================================
+   SERVICES
+========================================================= */
+
+.services {
+    background: var(--light);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+    color: var(--navy);
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.learn {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-image {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+}
+
+.about-badge {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    max-width: 250px;
+}
+
+.about-badge strong {
+    color: var(--navy);
+    display: block;
+    font-size: 18px;
+}
+
+.about-badge span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.about-text p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.check-list {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.check-list li {
+    margin-bottom: 13px;
+    font-weight: 600;
+}
+
+.check-list li::before {
+    content: "✓";
+    color: var(--orange);
+    margin-right: 10px;
+    font-weight: 900;
+}
+
+/* =========================================================
+   CEO
+========================================================= */
+
+.ceo-section {
+    background: linear-gradient(135deg, #f6f9fc, #ffffff);
+}
+
+.ceo-grid {
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.ceo-photo {
+    position: relative;
+}
+
+.ceo-photo img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 25px;
+    box-shadow: var(--shadow);
+    background: white;
+}
+
+.ceo-card {
+    position: absolute;
+    left: 25px;
+    right: 25px;
+    bottom: -25px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.ceo-card strong {
+    display: block;
+    color: var(--navy);
+    font-size: 20px;
+}
+
+.ceo-card span {
+    color: var(--orange);
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.ceo-content h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--navy);
+    font-size: 50px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.ceo-content p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.ceo-contact {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* =========================================================
+   DESTINATIONS
+========================================================= */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.destination {
+    height: 330px;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    color: white;
+}
+
+.destination img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.destination:hover img {
+    transform: scale(1.08);
+}
+
+.destination::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 35%,
+        rgba(0, 0, 0, 0.85)
+    );
+}
+
+.destination-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    z-index: 2;
+}
+
+.destination-info h3 {
+    font-size: 23px;
+    margin-bottom: 3px;
+}
+
+.destination-info span {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* =========================================================
+   FLIGHTS
+========================================================= */
+
+.flight-section {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 26, 53, 0.96),
+            rgba(7, 26, 53, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2000&q=85")
+        center/cover;
+    color: white;
+}
+
+.flight-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.flight-section h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.flight-section p {
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 28px;
+}
+
+.flight-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.flight-feature {
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* =========================================================
+   TOUR PACKAGES
+========================================================= */
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.package {
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    background: white;
+    transition: 0.3s;
+}
+
+.package:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.package img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.package-content {
+    padding: 25px;
+}
+
+.package-content h3 {
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.package-content p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+/* =========================================================
+   PROCESS
+========================================================= */
+
+.process {
+    background: var(--light);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+}
+
+.process-card {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.process-number {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin: auto auto 18px;
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: var(--gold);
+    font-weight: 800;
+}
+
+.process-card h4 {
+    color: var(--navy);
+    margin-bottom: 5px;
+}
+
+.process-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* =========================================================
+   CONSULTATION
+========================================================= */
+
+.consultation {
+    background: var(--navy);
+    color: white;
+}
+
+.consult-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.consultation h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 50px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.consultation p {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.form {
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    color: var(--text);
+    box-shadow: var(--shadow);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 13px;
+    font-family: inherit;
+    outline: none;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--blue);
+}
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.contact-card h3 {
+    margin-bottom: 7px;
+    color: var(--navy);
+}
+
+.contact-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    background: #041226;
+    color: white;
+    padding: 70px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+footer h3 {
+    margin-bottom: 18px;
+}
+
+footer p,
+footer a {
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 13px;
+}
+
+footer a {
+    display: block;
+    margin-bottom: 9px;
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+.footer-logo img {
+    width: 190px;
+    height: auto;
+    object-fit: contain;
+    background: white;
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 22px;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 12px;
+}
+
+/* =========================================================
+   FLOATING BUTTONS
+========================================================= */
+
+.floating {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.float-btn {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 21px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp {
+    background: #25d366;
+}
+
+.phone {
+    background: var(--blue);
+}
+
+/* =========================================================
+   RESPONSIVE TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .nav-links,
+    .nav-cta {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-grid,
+    .package-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .about-grid,
+    .flight-grid,
+    .consult-grid,
+    .ceo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ceo-grid {
+        gap: 50px;
+    }
+
+    .ceo-photo {
+        max-width: 500px;
+        margin: auto;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    section {
+        padding: 70px 0;
+    }
+
+    .topbar-inner {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .topbar-inner span:last-child {
+        display: none;
+    }
+
+    .hero {
+        min-height: 650px;
+    }
+
+    .hero h1 {
+        font-size: 47px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .quick-grid,
+    .service-grid,
+    .package-grid,
+    .destination-grid,
+    .contact-grid,
+    .process-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-card {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .quick-card:last-child {
+        border-bottom: 0;
+    }
+
+    .flight-section h2,
+    .consultation h2,
+    .ceo-content h2 {
+        font-size: 40px;
+    }
+
+    .flight-features {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 55px;
+    }
+
+    .logo-text strong {
+        font-size: 13px;
+    }
+
+    .logo-text span {
+        font-size: 8px;
+    }
+
+    .ceo-photo img {
+        height: 450px;
+    }
+
+    .floating {
+        right: 15px;
+        bottom: 15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================================================
+     TOP BAR
+========================================================= -->
+
+<div class="topbar">
+
+    <div class="container topbar-inner">
+
+        <span>
+            ✈ Professional Travel & Visa Assistance
+        </span>
+
+        <span>
+            📍 Kathmandu, Nepal &nbsp; | &nbsp;
+            📞 +977-9763665264
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+
+<nav>
+
+    <div class="container nav-inner">
+
+        <!-- COMPANY LOGO -->
+        <a href="#home" class="logo">
+
+            <img
+                src="https://cdn.phototourl.com/free/2026-08-12-91dceb43-640b-4368-b80f-ea7fd2004870.png"
+                alt="Mr. Kharel Tours & Travels Logo"
+            >
+
+            <div class="logo-text">
+
+                <strong>MR. KHAREL</strong>
+
+                <span>
+                    TOURS & TRAVELS
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- DESKTOP MENU -->
+
+        <div class="nav-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#services">Services</a>
+
+            <a href="#destinations">Destinations</a>
+
+            <a href="#flights">Flights</a>
+
+            <a href="#tours">Tours</a>
+
+            <a href="#about">About</a>
+
+            <a href="#ceo">CEO</a>
+
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <a href="#consultation" class="btn btn-primary nav-cta">
+            Book Consultation
+        </a>
+
+
+        <!-- MOBILE MENU -->
+
+        <div
+            class="mobile-menu"
+            onclick="toggleMobileMenu()"
+        >
+            ☰
+        </div>
+
+    </div>
+
+
+    <div class="mobile-nav" id="mobileNav">
+
+        <a href="#home" onclick="closeMobileMenu()">
+            Home
+        </a>
+
+        <a href="#services" onclick="closeMobileMenu()">
+            Services
+        </a>
+
+        <a href="#destinations" onclick="closeMobileMenu()">
+            Destinations
+        </a>
+
+        <a href="#flights" onclick="closeMobileMenu()">
+            Flights
+        </a>
+
+        <a href="#tours" onclick="closeMobileMenu()">
+            Tours
+        </a>
+
+        <a href="#about" onclick="closeMobileMenu()">
+            About
+        </a>
+
+        <a href="#ceo" onclick="closeMobileMenu()">
+            CEO
+        </a>
+
+        <a href="#contact" onclick="closeMobileMenu()">
+            Contact
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                Mr. Kharel Tours & Travels
+            </span>
+
+            <h1>
+                Your Journey Begins With Us.
+            </h1>
+
+            <p>
+                Complete travel, visa and documentation solutions
+                from Nepal to destinations around the world.
+                Get professional assistance for visas,
+                international flight tickets, documentation
+                and tour packages.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#consultation"
+                    class="btn btn-orange"
+                >
+                    Get Free Consultation
+                </a>
+
+                <a
+                    href="#services"
+                    class="btn btn-outline"
+                >
+                    Explore Services
+                </a>
+
+            </div>
+
+            <div class="trust-line">
+
+                ✓ Professional Assistance
+                &nbsp;&nbsp;
+
+                ✓ Competitive Travel Options
+                &nbsp;&nbsp;
+
+                ✓ Kathmandu, Nepal
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     QUICK SERVICES
+========================================================= -->
+
+<section class="quick-services">
+
+    <div class="container quick-grid">
+
+        <div class="quick-card">
+
+            <div class="icon">
+                🛂
+            </div>
+
+            <h3>
+                Visa Assistance
+            </h3>
+
+            <p>
+                Professional guidance for different visa applications.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="icon">
+                📄
+            </div>
+
+            <h3>
+                Documentation
+            </h3>
+
+            <p>
+                Assistance with travel and visa documentation.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="icon">
+                ✈️
+            </div>
+
+            <h3>
+                Flight Tickets
+            </h3>
+
+            <p>
+                International flight booking at competitive fares.
+            </p>
+
+        </div>
+
+
+        <div class="quick-card">
+
+            <div class="icon">
+                🌍
+            </div>
+
+            <h3>
+                Tour Packages
+            </h3>
+
+            <p>
+                Customized holidays and international tour packages.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SERVICES
+========================================================= -->
+
+<section
+    class="services"
+    id="services"
+>
+
+    <div class="container">
+
+        <div class="section-heading center">
+
+            <span class="eyebrow">
+                Our Services
+            </span>
+
+            <h2>
+                Everything You Need For Your Journey
+            </h2>
+
+            <p>
+                From documentation to flights and tour packages,
+                we provide convenient travel support under one roof.
+            </p>
+
+        </div>
+
+
+        <div class="service-grid">
+
+
+            <div class="service-card">
+
+                <div class="icon">
+                    🛂
+                </div>
+
+                <h3>
+                    Visa Assistance
+                </h3>
+
+                <p>
+                    Guidance and application support for tourist,
+                    student, work, family and other visa categories.
+                </p>
+
+                <a
+                    href="#consultation"
+                    class="learn"
+                >
+                    Enquire Now →
+                </a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="icon">
+                    📑
+                </div>
+
+                <h3>
+                    Documentation
+                </h3>
+
+                <p>
+                    Assistance with document preparation,
+                    organization, itineraries and application
+                    requirements.
+                </p>
+
+                <a
+                    href="#consultation"
+                    class="learn"
+                >
+                    Get Assistance →
+                </a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="icon">
+                    ✈️
+                </div>
+
+                <h3>
+                    Flight Tickets
+                </h3>
+
+                <p>
+                    International one-way, round-trip and
+                    multi-city flight booking assistance.
+                </p>
+
+                <a
+                    href="#flights"
+                    class="learn"
+                >
+                    Request Fare →
+                </a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="icon">
+                    🏨
+                </div>
+
+                <h3>
+                    Tour Packages
+                </h3>
+
+                <p>
+                    Family holidays, group tours, honeymoon packages
+                    and customized international trips.
+                </p>
+
+                <a
+                    href="#tours"
+                    class="learn"
+                >
+                    View Packages →
+                </a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="icon">
+                    🧳
+                </div>
+
+                <h3>
+                    Travel Consultation
+                </h3>
+
+                <p>
+                    Personalized guidance to help you plan your
+                    international travel requirements.
+                </p>
+
+                <a
+                    href="#consultation"
+                    class="learn"
+                >
+                    Book Consultation →
+                </a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="icon">
+                    🌎
+                </div>
+
+                <h3>
+                    Complete Travel Support
+                </h3>
+
+                <p>
+                    Convenient assistance covering documentation,
+                    flights, accommodation and tour planning.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="learn"
+                >
+                    Contact Us →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT COMPANY
+========================================================= -->
+
+<section id="about">
+
+    <div class="container about-grid">
+
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=85"
+                alt="International Travel"
+            >
+
+            <div class="about-badge">
+
+                <strong>
+                    Travel With Confidence
+                </strong>
+
+                <span>
+                    Professional assistance from consultation
+                    to travel preparation.
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-text">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    About Us
+                </span>
+
+                <h2>
+                    Your Trusted Travel Partner From Nepal
+                </h2>
+
+            </div>
+
+
+            <p>
+                Mr. Kharel Tours & Travels is a Kathmandu-based
+                travel service provider helping travelers with
+                visa assistance, documentation, international
+                flight tickets and tour packages.
+            </p>
+
+            <p>
+                Our goal is to make international travel planning
+                easier, clearer and more convenient through
+                personalized support.
+            </p>
+
+
+            <ul class="check-list">
+
+                <li>
+                    Professional Travel Guidance
+                </li>
+
+                <li>
+                    Documentation Assistance
+                </li>
+
+                <li>
+                    International Flight Support
+                </li>
+
+                <li>
+                    Customized Tour Packages
+                </li>
+
+                <li>
+                    Personalized Customer Service
+                </li>
+
+            </ul>
+
+
+            <a
+                href="#consultation"
+                class="btn btn-primary"
+            >
+                Talk To Our Consultant
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CEO SECTION
+========================================================= -->
+
+<section
+    class="ceo-section"
+    id="ceo"
+>
+
+    <div class="container ceo-grid">
+
+
+        <!-- CEO PHOTO -->
+
+        <div class="ceo-photo">
+
+            <img
+                src="https://cdn.phototourl.com/free/2026-08-12-149f55cb-8e3b-4b80-9cae-c6c27c3fbd34.jpg"
+                alt="Bishwas Kharel - CEO of Mr. Kharel Tours & Travels"
+            >
+
+
+            <div class="ceo-card">
+
+                <strong>
+                    Bishwas Kharel
+                </strong>
+
+                <span>
+                    Chief Executive Officer
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- CEO CONTENT -->
+
+        <div class="ceo-content">
+
+            <span class="eyebrow">
+                Meet Our CEO
+            </span>
+
+            <h2>
+                Leadership You Can Trust.
+            </h2>
+
+
+            <p>
+                <strong>
+                    Bishwas Kharel
+                </strong>
+                is the Chief Executive Officer of
+                Mr. Kharel Tours & Travels.
+            </p>
+
+
+            <p>
+                With a focus on professional travel assistance,
+                customer service and reliable travel planning,
+                Mr. Kharel leads the company with the goal of
+                making international travel simpler and more
+                convenient for clients from Nepal.
+            </p>
+
+
+            <p>
+                Whether you need visa assistance, documentation
+                support, international flight tickets or a
+                customized tour package, our team is ready to
+                discuss your travel requirements.
+            </p>
+
+
+            <div class="ceo-contact">
+
+                <a
+                    href="https://wa.me/9779763665264?text=Hello%20Bishwas%20Kharel%2C%20I%20would%20like%20to%20enquire%20about%20travel%20services"
+                    target="_blank"
+                    class="btn"
+                    style="background:#25d366;color:white;"
+                >
+                    💬 WhatsApp CEO
+                </a>
+
+
+                <a
+                    href="tel:+9779763665264"
+                    class="btn btn-primary"
+                >
+                    📞 Call CEO
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     DESTINATIONS
+========================================================= -->
+
+<section
+    id="destinations"
+    class="services"
+>
+
+    <div class="container">
+
+
+        <div class="section-heading center">
+
+            <span class="eyebrow">
+                Destinations
+            </span>
+
+            <h2>
+                Explore The World
+            </h2>
+
+            <p>
+                Tell us where you want to go and our team can help
+                you understand your travel and documentation
+                requirements.
+            </p>
+
+        </div>
+
+
+        <div class="destination-grid">
+
+
+            <div class="destination">
+
+                <img
+                    src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=900&q=80"
+                    alt="Europe"
+                >
+
+                <div class="destination-info">
+
+                    <h3>
+                        Europe
+                    </h3>
+
+                    <span>
+                        Germany • France • Italy • Switzerland
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="destination">
+
+                <img
+                    src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d4?auto=format&fit=crop&w=900&q=80"
+                    alt="Australia"
+                >
+
+                <div class="destination-info">
+
+                    <h3>
+                        Australia
+                    </h3>
+
+                    <span>
+                        Travel • Study • Family Visits
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="destination">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=900&q=80"
+                    alt="New Zealand"
+                >
+
+                <div class="destination-info">
+
+                    <h3>
+                        New Zealand
+                    </h3>
+
+                    <span>
+                        Tourism • Family Visits • Travel
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="destination">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=900&q=80"
+                    alt="Canada"
+                >
+
+                <div class="destination-info">
+
+                    <h3>
+                        Canada
+                    </h3>
+
+                    <span>
+                        Travel • Study • Family Visits
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="destination">
+
+                <img
+                    src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=900&q=80"
+                    alt="USA"
+                >
+
+                <div class="destination-info">
+
+                    <h3>
+                        USA
+                    </h3>
+
+                    <span>
+                        Tourism • Business • Family Visits
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="destination">
+
+                <img
+                    src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=900&q=80"
+                    alt="United Kingdom"
+                >
+
+                <div class="destination-info">
+
+                    <h3>
+                        United Kingdom
+                    </h3>
+
+                    <span>
+                        Tourism • Family • Business
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="destination">
+
+                <img
+                    src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?auto=format&fit=crop&w=900&q=80"
+                    alt="Asia"
+                >
+
+                <div class="destination-info">
+
+                    <h3>
+                        Asia
+                    </h3>
+
+                    <span>
+                        Japan • Thailand • Singapore • Malaysia
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="destination">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"
+                    alt="Dubai"
+                >
+
+                <div class="destination-info">
+
+                    <h3>
+                        Dubai & UAE
+                    </h3>
+
+                    <span>
+                        Tourism • Business • Holidays
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FLIGHTS
+========================================================= -->
+
+<section
+    class="flight-section"
+    id="flights"
+>
+
+    <div class="container flight-grid">
+
+
+        <div>
+
+            <span class="eyebrow">
+                Flight Tickets
+            </span>
+
+            <h2>
+                Fly Anywhere. Travel With Ease.
+            </h2>
+
+            <p>
+                Get assistance with international flight bookings
+                and find suitable travel options at competitive prices.
+            </p>
+
+            <a
+                href="#consultation"
+                class="btn btn-orange"
+            >
+                Request Flight Fare
+            </a>
+
+        </div>
+
+
+        <div class="flight-features">
+
+            <div class="flight-feature">
+                ✈️ International Flights
+            </div>
+
+            <div class="flight-feature">
+                🔄 Round Trip Tickets
+            </div>
+
+            <div class="flight-feature">
+                ➡️ One Way Tickets
+            </div>
+
+            <div class="flight-feature">
+                👥 Group Bookings
+            </div>
+
+            <div class="flight-feature">
+                🗺️ Multi-City Travel
+            </div>
+
+            <div class="flight-feature">
+                📅 Travel Date Assistance
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     TOUR PACKAGES
+========================================================= -->
+
+<section id="tours">
+
+    <div class="container">
+
+
+        <div class="section-heading center">
+
+            <span class="eyebrow">
+                Tour Packages
+            </span>
+
+            <h2>
+                Discover Your Next Adventure
+            </h2>
+
+            <p>
+                Choose from international holidays or contact us
+                for a customized travel plan.
+            </p>
+
+        </div>
+
+
+        <div class="package-grid">
+
+
+            <div class="package">
+
+                <img
+                    src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1000&q=80"
+                    alt="Europe Tour"
+                >
+
+                <div class="package-content">
+
+                    <h3>
+                        Europe Experience
+                    </h3>
+
+                    <p>
+                        Explore iconic European cities and create
+                        unforgettable travel memories.
+                    </p>
+
+                    <a
+                        href="#consultation"
+                        class="btn btn-primary"
+                    >
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="package">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80"
+                    alt="Dubai Tour"
+                >
+
+                <div class="package-content">
+
+                    <h3>
+                        Dubai Holiday
+                    </h3>
+
+                    <p>
+                        Enjoy a customized Dubai holiday with
+                        travel and accommodation assistance.
+                    </p>
+
+                    <a
+                        href="#consultation"
+                        class="btn btn-primary"
+                    >
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="package">
+
+                <img
+                    src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1000&q=80"
+                    alt="Japan Tour"
+                >
+
+                <div class="package-content">
+
+                    <h3>
+                        Asia Adventures
+                    </h3>
+
+                    <p>
+                        Discover amazing destinations across Asia
+                        with customized travel planning.
+                    </p>
+
+                    <a
+                        href="#consultation"
+                        class="btn btn-primary"
+                    >
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     PROCESS
+========================================================= -->
+
+<section class="process">
+
+    <div class="container">
+
+
+        <div class="section-heading center">
+
+            <span class="eyebrow">
+                Our Process
+            </span>
+
+            <h2>
+                Simple. Clear. Professional.
+            </h2>
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    01
+                </div>
+
+                <h4>
+                    Consultation
+                </h4>
+
+                <p>
+                    Tell us about your travel plans.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    02
+                </div>
+
+                <h4>
+                    Assessment
+                </h4>
+
+                <p>
+                    We review your requirements.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    03
+                </div>
+
+                <h4>
+                    Documents
+                </h4>
+
+                <p>
+                    Prepare the required documents.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    04
+                </div>
+
+                <h4>
+                    Application
+                </h4>
+
+                <p>
+                    Proceed with your selected service.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    05
+                </div>
+
+                <h4>
+                    Preparation
+                </h4>
+
+                <p>
+                    Receive final travel guidance.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    06
+                </div>
+
+                <h4>
+                    Journey
+                </h4>
+
+                <p>
+                    Start your international journey.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONSULTATION
+========================================================= -->
+
+<section
+    class="consultation"
+    id="consultation"
+>
+
+    <div class="container consult-grid">
+
+
+        <div>
+
+            <span class="eyebrow">
+                Free Consultation
+            </span>
+
+            <h2>
+                Let's Plan Your Journey.
+            </h2>
+
+            <p>
+                Tell us about your destination and travel requirements.
+                Our team will contact you to discuss the available options.
+            </p>
+
+            <br>
+
+            <p>
+
+                📞 +977-9763665264
+
+                <br>
+
+                ✉ bishwaskharel42@gmail.com
+
+                <br>
+
+                📍 Kathmandu, Nepal
+
+            </p>
+
+        </div>
+
+
+        <!-- WHATSAPP FORM -->
+
+        <form
+            class="form"
+            onsubmit="sendWhatsApp(event)"
+        >
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label>
+                        Full Name
+                    </label>
+
+                    <input
+                        id="name"
+                        type="text"
+                        placeholder="Your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Phone Number
+                    </label>
+
+                    <input
+                        id="phone"
+                        type="tel"
+                        placeholder="Your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Email
+                    </label>
+
+                    <input
+                        id="email"
+                        type="email"
+                        placeholder="Your email"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Destination
+                    </label>
+
+                    <input
+                        id="destination"
+                        type="text"
+                        placeholder="e.g. Germany"
+                    >
+
+                </div>
+
+
+                <div class="form-group full">
+
+                    <label>
+                        Service Required
+                    </label>
+
+                    <select id="service">
+
+                        <option>
+                            Visa Assistance
+                        </option>
+
+                        <option>
+                            Documentation
+                        </option>
+
+                        <option>
+                            Flight Ticket
+                        </option>
+
+                        <option>
+                            Tour Package
+                        </option>
+
+                        <option>
+                            Travel Consultation
+                        </option>
+
+                        <option>
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group full">
+
+                    <label>
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        placeholder="Tell us about your travel plans..."
+                    ></textarea>
+
+                </div>
+
+
+                <div class="form-group full">
+
+                    <button
+                        class="btn btn-primary"
+                        type="submit"
+                    >
+                        💬 Send Enquiry on WhatsApp
+                    </button>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section id="contact">
+
+    <div class="container">
+
+
+        <div class="section-heading center">
+
+            <span class="eyebrow">
+                Contact Us
+            </span>
+
+            <h2>
+                We're Ready To Help
+            </h2>
+
+            <p>
+                Contact Mr. Kharel Tours & Travels for travel,
+                visa, documentation, flight and tour assistance.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <!-- CALL -->
+
+            <div class="contact-card">
+
+                <div
+                    class="icon"
+                    style="margin:0 auto 15px;"
+                >
+                    📞
+                </div>
+
+                <h3>
+                    Call Us
+                </h3>
+
+                <p>
+                    +977-9763665264
+                </p>
+
+                <br>
+
+                <a
+                    href="tel:+9779763665264"
+                    class="btn btn-primary"
+                >
+                    Call Now
+                </a>
+
+            </div>
+
+
+            <!-- WHATSAPP -->
+
+            <div class="contact-card">
+
+                <div
+                    class="icon"
+                    style="margin:0 auto 15px;"
+                >
+                    💬
+                </div>
+
+                <h3>
+                    WhatsApp
+                </h3>
+
+                <p>
+                    +977-9763665264
+                </p>
+
+                <br>
+
+                <a
+                    href="https://wa.me/9779763665264"
+                    target="_blank"
+                    class="btn"
+                    style="background:#25d366;color:white;"
+                >
+                    WhatsApp Us
+                </a>
+
+            </div>
+
+
+            <!-- EMAIL -->
+
+            <div class="contact-card">
+
+                <div
+                    class="icon"
+                    style="margin:0 auto 15px;"
+                >
+                    ✉️
+                </div>
+
+                <h3>
+                    Email
+                </h3>
+
+                <p>
+                    bishwaskharel42@gmail.com
+                </p>
+
+                <br>
+
+                <a
+                    href="mailto:bishwaskharel42@gmail.com"
+                    class="btn btn-primary"
+                >
+                    Email Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+
+            <!-- FOOTER COMPANY -->
+
+            <div>
+
+                <div class="footer-logo">
+
+                    <!-- COMPANY LOGO AGAIN -->
+
+                    <img
+                        src="https://cdn.phototourl.com/free/2026-08-12-91dceb43-640b-4368-b80f-ea7fd2004870.png"
+                        alt="Mr. Kharel Tours & Travels"
+                    >
+
+                </div>
+
+
+                <p>
+                    Professional travel, visa assistance,
+                    documentation, international flight tickets
+                    and tour packages from Kathmandu, Nepal.
+                </p>
+
+                <br>
+
+                <p>
+
+                    <strong style="color:white;">
+                        CEO: Bishwas Kharel
+                    </strong>
+
+                </p>
+
+            </div>
+
+
+            <!-- SERVICES -->
+
+            <div>
+
+                <h3>
+                    Services
+                </h3>
+
+                <a href="#services">
+                    Visa Assistance
+                </a>
+
+                <a href="#services">
+                    Documentation
+                </a>
+
+                <a href="#flights">
+                    Flight Tickets
+                </a>
+
+                <a href="#tours">
+                    Tour Packages
+                </a>
+
+            </div>
+
+
+            <!-- DESTINATIONS -->
+
+            <div>
+
+                <h3>
+                    Destinations
+                </h3>
+
+                <a href="#destinations">
+                    Europe
+                </a>
+
+                <a href="#destinations">
+                    Australia
+                </a>
+
+                <a href="#destinations">
+                    New Zealand
+                </a>
+
+                <a href="#destinations">
+                    Canada
+                </a>
+
+                <a href="#destinations">
+                    USA
+                </a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div>
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    Kathmandu, Nepal
+                </p>
+
+                <p>
+                    +977-9763665264
+                </p>
+
+                <p>
+                    bishwaskharel42@gmail.com
+                </p>
+
+                <br>
+
+                <a
+                    href="https://wa.me/9779763665264"
+                    target="_blank"
+                >
+                    WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Mr. Kharel Tours & Travels.
+                All Rights Reserved.
+            </span>
+
+            <span>
+                Visa approval is subject to the relevant
+                embassy/authority.
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     FLOATING CONTACT BUTTONS
+========================================================= -->
+
+<div class="floating">
+
+
+    <!-- WHATSAPP -->
+
+    <a
+        class="float-btn whatsapp"
+        href="https://wa.me/9779763665264?text=Hello%20Mr.%20Kharel%20Tours%20%26%20Travels%2C%20I%20would%20like%20to%20enquire%20about%20your%20services"
+        target="_blank"
+        aria-label="WhatsApp"
+    >
+        💬
+    </a>
+
+
+    <!-- PHONE -->
+
+    <a
+        class="float-btn phone"
+        href="tel:+9779763665264"
+        aria-label="Call"
+    >
+        📞
+    </a>
+
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+function toggleMobileMenu() {
+
+    const menu = document.getElementById("mobileNav");
+
+    if (menu.style.display === "block") {
+
+        menu.style.display = "none";
+
+    } else {
+
+        menu.style.display = "block";
+
+    }
+
+}
+
+
+function closeMobileMenu() {
+
+    document.getElementById("mobileNav").style.display = "none";
+
+}
+
+
+/* =========================================================
+   WHATSAPP FORM
+========================================================= */
+
+function sendWhatsApp(event) {
+
+    event.preventDefault();
+
+
+    const name =
+        document.getElementById("name").value.trim();
+
+
+    const phone =
+        document.getElementById("phone").value.trim();
+
+
+    const email =
+        document.getElementById("email").value.trim();
+
+
+    const destination =
+        document.getElementById("destination").value.trim();
+
+
+    const service =
+        document.getElementById("service").value;
+
+
+    const message =
+        document.getElementById("message").value.trim();
+
+
+    const whatsappMessage =
+        "Hello Mr. Kharel Tours & Travels,\n\n" +
+
+        "*New Travel Enquiry*\n\n" +
+
+        "Name: " +
+        name +
+        "\n" +
+
+        "Phone: " +
+        phone +
+        "\n" +
+
+        "Email: " +
+        email +
+        "\n" +
+
+        "Destination: " +
+        destination +
+        "\n" +
+
+        "Service: " +
+        service +
+        "\n" +
+
+        "Message: " +
+        message;
+
+
+    const whatsappURL =
+        "https://wa.me/9779763665264?text=" +
+        encodeURIComponent(whatsappMessage);
+
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
